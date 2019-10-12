@@ -20,3 +20,12 @@ TODO
 
 **Export Results** - Creates a text file containing reconstructed data information and a CSV file of the EUE analysis.  Results must be generated first, and the created files will be sent to the output file.
 
+
+### Other Notes
+
+* First column in the input file must contain the date in dd/ww/yyyy format.  
+* Second column must contain the time in hh:mm:ss format.
+* The column containing the calibrated data can be anywhere else.
+
+
+
