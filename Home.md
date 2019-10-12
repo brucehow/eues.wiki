@@ -8,7 +8,7 @@ TODO
 
 **Column Analysed** - Input the column name of the calibrated data within the input file.  This is case sensitive.
 
-**Sample Rate Used** - Input the intervals of the time column within the input file.  This should be written in seconds (e.g. if the intervals are 5 minutes, you would input 300).
+**Sample Rate Used** - Input the intervals of the time column within the input file.  This is written in seconds and should be an integer.
 
 **Start Time** - Input the time that the analysis will begin at.  Time must be given as the sum of hours between the first time in the file and desired starting time (e.g. if the starting time and date of the file is 00:00:00 February 1,  and desired start time is 12:00:00 Feb 2, then the start time would be 36).  Only integers are accepted.
 
