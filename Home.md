@@ -18,5 +18,5 @@ TODO
 
 **Generate Results** - Outputs information to the system display.  
 
-**Export Results** - Creates a text file containing reconstructed data information and a CSV file of the EUE analysis.  Results must be generated first, and will be sent to the output file.
+**Export Results** - Creates a text file containing reconstructed data information and a CSV file of the EUE analysis.  Results must be generated first, and the created files will be sent to the output file.
 
