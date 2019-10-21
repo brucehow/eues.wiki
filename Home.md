@@ -6,7 +6,7 @@ TODO
 
 **Choose File** - Select the path to the file you wish to analyse.  Only Microsoft Excel files (.xlsx) are accepted.
 
-**Column Analysed** - Input the column name of the calibrated data within the input file.  This is case sensitive.
+**Column Analysed** - Input the column name of the data within the input file.  This is case sensitive.
 
 **Sample Rate Used** - Input the time intervals between the analysed data column of the input file.  This is written in seconds and should be an integer.
 
@@ -16,10 +16,16 @@ TODO
 
 **Wavelet Type** - Select the mother wavelet type to be used for the analysis.
 
+**EUE Threshold(SD)** - Choose a standard deviation value to calculate EUEs.  Should be within range of 0-3.  Recommended 0.25 or 0.5.  Can have decimals.
+
 **Generate Results** - Outputs information to the system display.  
 
-**Export Results** - Creates a text file containing reconstructed data information and a CSV file of the EUE analysis.  Results must be generated first, and the created files will be sent to the output file.
+**Export Results** - Creates a text file containing reconstructed data information and a CSV file of the EUE analysis. Also generates graphs displaying the original data and reconstructed data, and a spectrogram of the reconstructed data. Results must be generated first, and the created files will be sent to the output file.  It's recommended that the user save the files after they're generated, as generating files in the future will replace the contents of the output file.
 
 
 
 
+**Additional Requirements**
+* Data column cannot have any missing rows, and the time intervals between each row must remain constant
+* Each data column must have the same number of rows (e.g. if the cheetah1 data column has 100 rows, then cheetah2 data column must also have 100 rows).  If there is only a data column, it can have any number of rows.
+* Only the data column is required, assuming the time intervals between the data points are known.  Other columns, such as time or date, can be optionally included.
