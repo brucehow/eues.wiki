@@ -41,7 +41,7 @@ Wavelet Type - Select the mother wavelet type to be used for the analysis.
 
 •  Only the data column is required, assuming the time intervals between the data points are known. Other columns, such as time or date, can be optionally included.
 
-### List of Wavelets
+# List of Wavelets Available
 
 -	Haar (haar)
 -	Daubechies (db)
