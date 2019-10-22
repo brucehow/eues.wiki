@@ -1,6 +1,14 @@
 # Installation Instructions
 
-TODO
+**Windows**
+1.  Download a copy of the provided file for Windows.  The file can be stored in any location on your computer.
+2.  Run the `EUE Analysis.exe` executable file to start the program
+3.  The program should open an interface window where it can be used to analyze EUEs.  Refer to the provided user manual if necessary.
+
+**Mac & Linux**
+1.  Download a copy of the provided files for the  Mac and  Linux versions. The file can be stored in any location on your computer.
+2.  Navigate into theEUEAnalysisfolder.
+3.  Look for the file namedEUEAnalysisand run it to start the program4.  The program should open an interface window where it can be used to analyze EUEs. Refer to the provided user manual if necessary.
 
 # User Guide
 
